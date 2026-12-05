@@ -38,7 +38,13 @@ Don't forget to enable WebSocket in this configuration.
 }
 ```
 
-![alt text](docs/image2.png)
+All results shown below were tested in VirtualBox and Proxmox VE.
+
+Before running the code, execute script.sh to generate API keys for production.
+
+<p align="center">
+  <img src="docs/image2.png" width="500">
+</p>
 
 ![alt text](docs/image.png)
 
