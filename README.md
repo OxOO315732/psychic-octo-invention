@@ -9,6 +9,11 @@ The key architectural principle is:
 - Users: Each employee supplies their own Gemini API key.
 - Traffic flow: Open WebUI → APISIX → Gemini.
 
+<p align="center">
+  <img src="docs/image4.png" width="500">
+</p>
+
+
 Don't forget to enable WebSocket in this configuration.
 
 ```json
