@@ -8,7 +8,7 @@ Claude route for apisix
     "proxy-rewrite": {
       "regex_uri": [
         "^/claude/v1/(.*)",
-        "/v1/$1"
+        "/$1"
       ],
       "headers": {
         "set": {
