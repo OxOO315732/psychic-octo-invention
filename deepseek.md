@@ -1,3 +1,6 @@
+Deepseek connection 
+
+```
 {
   "uri": "/deepseek/*",
   "plugins": {
@@ -22,3 +25,4 @@
     }
   }
 }
+```
