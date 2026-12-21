@@ -1,4 +1,4 @@
-Deepseek connection 
+Deepseek route for apisix
 
 ```
 {
