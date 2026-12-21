@@ -1,4 +1,5 @@
 ChatGPT route for apisix
+
 ```json
 {
   "uri": "/openai/*",
