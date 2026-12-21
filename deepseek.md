@@ -1,6 +1,6 @@
 Deepseek route for apisix
 
-```
+```json
 {
   "uri": "/deepseek/*",
   "plugins": {
