@@ -1,4 +1,5 @@
 Claude route for apisix
+
 ```json
 {
   "uri": "/claude/v1/*",
