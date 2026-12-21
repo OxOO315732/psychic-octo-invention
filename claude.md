@@ -1,4 +1,4 @@
-Claude
+Claude route for apisix
 ```
 {
   "uri": "/claude/v1/*",
