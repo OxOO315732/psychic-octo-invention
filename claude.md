@@ -2,7 +2,7 @@ Claude route for apisix
 
 ```json
 {
-  "uri": "/claude/v1/*",
+  "uri": "/claude/*",
   "methods": ["GET", "POST", "OPTIONS"],
   "plugins": {
     "proxy-rewrite": {
