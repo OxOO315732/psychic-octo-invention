@@ -27,4 +27,4 @@ echo "WEBUI_SECRET_KEY=$SECRET_KEY" >> "$ENV_FILE"
 
 chmod 600 "$ENV_FILE"
 
-echo "Open WebUI secret key generated successfully."
+echo "SUCCESS: Open WebUI API key created."
