@@ -1,6 +1,6 @@
 services:
   open-webui:
-    image: ghcr.io/open-webui/open-webui:v0.13.5
+    image: ghcr.io/open-webui/open-webui:v0.13.3
     container_name: open-webui
     ports:
       - "0.0.0.0:80:8080"
