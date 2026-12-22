@@ -13,8 +13,10 @@ ChatGPT route for apisix
     "cors": {
       "allow_origins": "https://YOUR-OPENWEBUI-DOMAIN",
       "allow_methods": "GET,POST,OPTIONS",
-      "allow_headers": "Authorization,Content-Type",
-      "max_age": 3600
+      "allow_headers": "Authorization,Content-Type,Accept,Origin",
+      "max_age": 3600,
+      "expose_headers": "Content-Type",
+      "allow_credential": false
     }
   },
   "upstream": {
