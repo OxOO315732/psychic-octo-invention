@@ -9,7 +9,7 @@ The key architectural principle is:
 - APISIX: Central API gateway and traffic entry point.
 - Google Gemini: External AI provider.
 - Users: Each employee supplies their own Gemini API key.
-- Traffic flow: Open WebUI → APISIX → Gemini.
+- Traffic flow: Open WebUI → APISIX → Internet.
 
 <p align="center">
   <img src="docs/image4.png" width="500">
