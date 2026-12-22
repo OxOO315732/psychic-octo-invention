@@ -2,6 +2,8 @@
 
 The project can be documented as an Enterprise AI Security Gateway: employees use their own Gemini API keys in Open WebUI, while all Gemini API requests pass through Apache APISIX.
 
+When an organization blocks AI usage, an alternative solution is to provide employees with controlled access to AI through an API Gateway. Configure routes for different AI providers, allowing employees to use third-party AI services securely. Sensitive data will be masked before being sent to external AI providers, reducing the risk of data leaks and providing centralized management and monitoring of third-party AI usage.
+
 The key architectural principle is:
 - Open WebUI: User interface and management of individual connections.
 - APISIX: Central API gateway and traffic entry point.
