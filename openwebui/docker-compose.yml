@@ -13,7 +13,7 @@ services:
       - webui-network
 
   nginx:
-    image: nginx:stable-alpine
+    image: nginx:1.30.9-alpine
     container_name: open-webui-nginx
     ports:
       - "80:80"
